@@ -9,7 +9,6 @@ return [
     ],
 
     'file' => [
-        // storage/app/tasks.json
         'path' => storage_path('app/tasks.json'),
     ],
 
